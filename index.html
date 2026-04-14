@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maíra Gregolin — Portfólio</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0D1117;
+  --ink-soft: #3D4451;
+  --paper: #F7F6F2;
+  --paper-warm: #EFEDE6;
+  --blue: #1B4F8A;
+  --blue-light: #E8F0FB;
+  --blue-mid: #2E6DB4;
+  --gold: #B8860B;
+  --gold-light: #FDF6E3;
+  --green: #1A6B4A;
+  --green-light: #E8F5EE;
+  --red-light: #FFF3F3;
+  --red: #993333;
+  --nav-w: 240px;
+  --radius: 8px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed;
+  top: 0; left: 0;
+  width: var(--nav-w);
+  height: 100vh;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  z-index: 100;
+  overflow-y: auto;
+}
+
+.nav-name {
+  font-family: 'Fraunces', serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.nav-role {
+  font-size: 11px;
+  color: #8899AA;
+  letter-spacing: 0.05em;
+  margin-bottom: 36px;
+  line-height: 1.5;
+}
+
+.nav-section {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: #556677;
+  text-transform: uppercase;
+  margin-top: 24px;
+  margin-bottom: 8px;
+  padding-left: 4px;
+}
+
+nav a {
+  display: block;
+  font-size: 13px;
+  color: #99AABB;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  margin-bottom: 2px;
+  transition: all 0.15s;
+  border-left: 2px solid transparent;
+}
+
+nav a:hover, nav a.active {
+  color: #fff;
+  background: rgba(255,255,255,0.06);
+  border-left-color: var(--blue-mid);
+}
+
+.nav-footer {
+  margin-top: auto;
+  padding-top: 24px;
+  font-size: 11px;
+  color: #445566;
+  line-height: 1.6;
+}
+
+.nav-footer a { color: #6688AA; font-size: 11px; }
+
+/* ── MAIN ── */
+main {
+  margin-left: var(--nav-w);
+  flex: 1;
+  max-width: 900px;
+  padding: 64px 56px 120px;
+}
+
+/* ── COVER ── */
+.cover {
+  margin-bottom: 80px;
+  padding-bottom: 60px;
+  border-bottom: 1px solid #DDD;
+}
+
+.cover h1 {
+  font-family: 'Fraunces', serif;
+  font-size: 52px;
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--ink);
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.cover h1 em {
+  font-style: italic;
+  color: var(--blue);
+}
+
+.cover .tagline {
+  font-size: 15px;
+  color: var(--ink-soft);
+  margin-bottom: 32px;
+  letter-spacing: 0.02em;
+}
+
+.cover-meta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.cover-meta span {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #778899;
+  background: var(--paper-warm);
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid #DDD;
+}
+
+.thesis-box {
+  background: var(--blue-light);
+  border-left: 4px solid var(--blue-mid);
+  padding: 20px 24px;
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.thesis-box .thesis-bold {
+  font-family: 'Fraunces', serif;
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--blue);
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.thesis-box p {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+
+/* ── SECTIONS ── */
+section {
+  margin-bottom: 80px;
+}
+
+.case-header {
+  background: var(--ink);
+  color: #fff;
+  padding: 32px 36px;
+  border-radius: var(--radius);
+  margin-bottom: 40px;
+}
+
+.case-header .case-num {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  color: #8899BB;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.case-header h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  font-weight: 300;
+  color: #fff;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.case-header .case-sub {
+  font-size: 14px;
+  color: #8899BB;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.section-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 16px;
+  margin-top: 40px;
+}
+
+p.body-text {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink-soft);
+  margin-bottom: 16px;
+}
+
+/* ── PRODUCTS GRID ── */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.product-card {
+  background: var(--paper-warm);
+  border: 1px solid #DDD;
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.product-card h4 {
+  font-family: 'Fraunces', serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.product-card ul {
+  list-style: none;
+}
+
+.product-card ul li {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  padding: 3px 0;
+  line-height: 1.5;
+}
+
+.product-card ul li::before {
+  content: "·  ";
+  color: var(--blue-mid);
+  font-weight: 700;
+}
+
+/* ── METRICS ── */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.metric {
+  background: var(--blue-light);
+  border: 1px solid #C8DCEE;
+  border-radius: var(--radius);
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.metric .val {
+  font-family: 'Fraunces', serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--blue);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.metric .lbl {
+  font-size: 12px;
+  color: var(--ink-soft);
+  display: block;
+  margin-bottom: 2px;
+}
+
+.metric .sub {
+  font-size: 11px;
+  color: #99AABB;
+  font-style: italic;
+}
+
+/* ── TWO COL ── */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.col-card {
+  border: 1px solid #DDD;
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.col-card.left { background: var(--paper-warm); }
+.col-card.right { background: var(--blue-light); }
+
+.col-card h5 {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 14px;
+}
+
+.col-card ul { list-style: none; }
+
+.col-card ul li {
+  font-size: 13px;
+  color: var(--ink-soft);
+  padding: 5px 0;
+  line-height: 1.5;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.col-card ul li::before { content: "→  "; color: var(--blue-mid); }
+
+/* ── CLIENT CASE ── */
+.client-case {
+  display: grid;
+  grid-template-columns: 180px 1fr 1fr;
+  gap: 0;
+  border: 1px solid #DDD;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.cc-client {
+  background: var(--blue);
+  color: #fff;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+
+.cc-client .cc-name {
+  font-family: 'Fraunces', serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.3;
+}
+
+.cc-client .cc-sector {
+  font-size: 11px;
+  color: #AACCEE;
+  font-style: italic;
+}
+
+.cc-before, .cc-after {
+  padding: 16px 18px;
+}
+
+.cc-before { background: var(--red-light); }
+.cc-after { background: var(--green-light); }
+
+.cc-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.cc-before .cc-tag { color: var(--red); }
+.cc-after .cc-tag { color: var(--green); }
+
+.cc-before p, .cc-after p {
+  font-size: 13px;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+.cc-signal {
+  font-size: 12px;
+  color: var(--blue);
+  font-weight: 500;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* ── QUOTE ── */
+.quote-box {
+  border-left: 4px solid var(--blue-mid);
+  background: var(--blue-light);
+  padding: 20px 24px;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  margin: 32px 0;
+}
+
+.quote-box p {
+  font-size: 15px;
+  font-style: italic;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+
+.quote-box.dark {
+  border-left-color: #445566;
+  background: #F0F4F8;
+}
+
+/* ── PROJECT CARD ── */
+.project-card {
+  background: var(--paper-warm);
+  border: 1px solid #DDD;
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin-bottom: 12px;
+}
+
+.project-card .pc-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+
+.project-card .pc-type {
+  font-size: 12px;
+  color: #99AABB;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.project-card .pc-role {
+  font-size: 13px;
+  color: var(--blue);
+  margin-bottom: 4px;
+}
+
+.project-card .pc-note {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* ── TIMELINE ── */
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.tl-card {
+  border: 1px solid #DDD;
+  border-radius: var(--radius);
+  padding: 18px;
+}
+
+.tl-card.t1 { background: var(--paper-warm); }
+.tl-card.t2 { background: var(--blue-light); }
+.tl-card.t3 { background: #EEF4FF; }
+
+.tl-card .tl-period {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: #99AABB;
+  margin-bottom: 6px;
+}
+
+.tl-card h5 {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.tl-card ul { list-style: none; }
+.tl-card ul li {
+  font-size: 12px;
+  color: var(--ink-soft);
+  padding: 3px 0;
+  line-height: 1.5;
+}
+.tl-card ul li::before { content: "·  "; color: var(--blue-mid); }
+
+/* ── SECTION TAG ── */
+.section-tag {
+  background: var(--blue-light);
+  border-radius: var(--radius);
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--blue);
+  margin: 32px 0 20px;
+  display: inline-block;
+}
+
+.section-tag.green { background: var(--green-light); color: var(--green); }
+.section-tag.gold { background: var(--gold-light); color: var(--gold); }
+
+/* ── RESEARCH CARD ── */
+.research-card {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 0;
+  border: 1px solid #DDD;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.rc-left {
+  background: var(--ink);
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.rc-left .rc-title {
+  font-family: 'Fraunces', serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.3;
+}
+
+.rc-left .rc-period {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: #8899BB;
+}
+
+.rc-right {
+  background: var(--blue-light);
+  padding: 18px 20px;
+}
+
+.rc-right .rc-anchor {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--blue);
+  margin-bottom: 6px;
+}
+
+.rc-right p {
+  font-size: 13px;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+/* ── ORIGIN HEADER ── */
+.origin-header {
+  background: #2A3A5A;
+  color: #fff;
+  padding: 32px 36px;
+  border-radius: var(--radius);
+  margin-bottom: 32px;
+}
+
+.origin-header .oh-label {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: #8899BB;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.origin-header h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 26px;
+  font-weight: 300;
+  color: #fff;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.origin-header .oh-meta {
+  font-size: 13px;
+  color: #8899BB;
+  font-style: italic;
+}
+
+/* ── CLOSING ── */
+.closing {
+  background: var(--blue);
+  color: #fff;
+  padding: 48px 40px;
+  border-radius: var(--radius);
+  margin-top: 80px;
+  text-align: center;
+}
+
+.closing h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 26px;
+  font-weight: 300;
+  color: #fff;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.closing p {
+  font-size: 15px;
+  color: #CCDDEE;
+  line-height: 1.75;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ── DIVIDER ── */
+hr.section-divider {
+  border: none;
+  border-top: 1px solid #E0DDD6;
+  margin: 60px 0;
+}
+
+/* ── SCROLL ACTIVE ── */
+nav a.active {
+  color: #fff;
+  background: rgba(255,255,255,0.08);
+  border-left-color: var(--blue-mid);
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  nav { width: 200px; }
+  main { margin-left: 200px; padding: 40px 32px 80px; }
+  .products-grid, .timeline { grid-template-columns: 1fr; }
+  .metrics { grid-template-columns: repeat(2, 1fr); }
+  .client-case { grid-template-columns: 1fr; }
+  .cc-client { padding: 14px 16px; }
+  .two-col { grid-template-columns: 1fr; }
+  .research-card { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  nav { display: none; }
+  main { margin-left: 0; padding: 32px 20px 80px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="sidenav">
+  <div class="nav-name">Maíra Gregolin</div>
+  <div class="nav-role">CPO · Head of Product & Strategy<br>Gestão de Produto e Projetos</div>
+
+  <div class="nav-section">Visão geral</div>
+  <a href="#cover">Apresentação</a>
+
+  <div class="nav-section">Case 01</div>
+  <a href="#tt-context">TrackingTrade</a>
+  <a href="#tt-products">Três produtos</a>
+  <a href="#tt-results">Resultados</a>
+  <a href="#tt-clients">Clientes — Antes / Depois</a>
+
+  <div class="nav-section">Case 02</div>
+  <a href="#imaxmuve">iMAX · MUVE Digital</a>
+  <a href="#b2c">Mobile B2C</a>
+  <a href="#enterprise">Stakeholders enterprise</a>
+  <a href="#spinoffs">Spin-offs</a>
+
+  <div class="nav-section">Case 03</div>
+  <a href="#regulados">Ambientes regulados</a>
+  <a href="#saude">Saúde</a>
+  <a href="#saneamento">Saneamento</a>
+  <a href="#governo">Governo</a>
+
+  <div class="nav-section">Origem</div>
+  <a href="#pesquisa">Pesquisa aplicada</a>
+
+  <div class="nav-footer">
+    <a href="https://linkedin.com/in/mairagregolin" target="_blank">LinkedIn ↗</a>
+  </div>
+</nav>
+
+<!-- MAIN -->
+<main>
+
+  <!-- COVER -->
+  <div class="cover" id="cover">
+    <h1>Maíra<br><em>Gregolin</em></h1>
+    <div class="tagline">CPO · Head of Product & Strategy · Gestão de Produto e Projetos</div>
+    <div class="cover-meta">
+      <span>B2B SaaS</span>
+      <span>Produto Mobile</span>
+      <span>Ambientes Regulados</span>
+      <span>Consultoria</span>
+      <span>São Paulo, SP</span>
+    </div>
+    <div class="thesis-box">
+      <div class="thesis-bold">A maioria das empresas não falha ao construir produtos. Falha no que acontece depois.</div>
+      <p>Este portfólio documenta projetos e produtos desenvolvidos ao longo de mais de 15 anos — em contextos B2C e B2B, mobile e multiplataforma, empresas e governo, saúde e educação. O fio condutor é sempre o mesmo: o que precisa mudar para que o processo de negócio do cliente funcione de forma consistente, comprovável e sem depender de pessoas-chave?</p>
+    </div>
+  </div>
+
+  <!-- ══ CASE 01 ══ -->
+  <section id="tt-context">
+    <div class="case-header">
+      <div class="case-num">Case 01</div>
+      <h2>TrackingTrade</h2>
+      <div class="case-sub">Head de Produto em três produtos B2B SaaS — governança comercial e de processos em enterprise</div>
+    </div>
+
+    <p class="body-text">TrackingTrade é uma plataforma B2B SaaS de governança comercial com três produtos. A empresa atende mais de 100 clientes enterprise em setores como bens de consumo, varejo, saúde, indústria e food service, incluindo Unilever, P&G, Samsung, LG, Bosch, Reckitt, Pepsico, C&A, Smart Fit, Midea, Whirlpool, Bayer, O Boticário, Johnson & Johnson e GPA.</p>
+  </section>
+
+  <section id="tt-products">
+    <div class="section-label">Três produtos — papéis e entregas</div>
+    <div class="products-grid">
+      <div class="product-card">
+        <h4>PriceTrack</h4>
+        <ul>
+          <li>Monitoramento de pricing em canais online e offline</li>
+          <li>Governança de MAP e conformidade comercial</li>
+          <li>Inteligência de mercado para decisão de pricing</li>
+          <li>Alertas automáticos de desvio e relatórios executivos</li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <h4>OneTrade</h4>
+        <ul>
+          <li>Gestão de equipes comerciais e promotores em campo</li>
+          <li>Roteirização, checklists e registro de visitas</li>
+          <li>Dashboards de performance por equipe e região</li>
+          <li>Integração com CRM e ERP do cliente</li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <h4>WeCheck</h4>
+        <ul>
+          <li>Governança de processos operacionais críticos</li>
+          <li>Checklists com evidência: foto, GPS, timestamp, assinatura</li>
+          <li>Conformidade com ANVISA, NR, ONA, AVCB, ISO</li>
+          <li>Alertas preventivos antes da falha, não depois</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-label">Estrutura construída</div>
+    <div class="two-col">
+      <div class="col-card left">
+        <h5>Onboarding e Ativação</h5>
+        <ul>
+          <li>Jornada estruturada dos primeiros 30 a 60 dias</li>
+          <li>Definição de sucesso por perfil de cliente e setor</li>
+          <li>Quick wins documentados nos primeiros 20 dias</li>
+          <li>Tempo de ativação: de meses para semanas</li>
+        </ul>
+      </div>
+      <div class="col-card right">
+        <h5>Enablement e Customer Success</h5>
+        <ul>
+          <li>Treinamento recorrente e conteúdo guiado por produto</li>
+          <li>Boas práticas replicáveis entre clientes do mesmo segmento</li>
+          <li>Checkpoints e indicadores de saúde da conta</li>
+          <li>Ações preventivas antes do churn silencioso</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="tt-results">
+    <div class="section-label">Resultados agregados</div>
+    <div class="metrics">
+      <div class="metric">
+        <span class="val">2×</span>
+        <span class="lbl">Base de clientes</span>
+        <span class="sub">em 3 anos</span>
+      </div>
+      <div class="metric">
+        <span class="val">+25%</span>
+        <span class="lbl">Crescimento anual</span>
+        <span class="sub">após estruturação</span>
+      </div>
+      <div class="metric">
+        <span class="val">−40%</span>
+        <span class="lbl">Redução de churn</span>
+        <span class="sub">de 10-20% para 5-10%</span>
+      </div>
+      <div class="metric">
+        <span class="val">115%</span>
+        <span class="lbl">NRR</span>
+        <span class="sub">antes: 85-95%</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="tt-clients">
+    <div class="section-label">Transformação de processo por cliente — o que mudou na prática</div>
+
+    <div class="client-case">
+      <div class="cc-client">
+        <div class="cc-name">Lello Condomínios</div>
+        <div class="cc-sector">Gestão Predial</div>
+      </div>
+      <div class="cc-before">
+        <span class="cc-tag">Antes</span>
+        <p>Gestão de manutenção predial sem visibilidade centralizada. Prestadores operavam sem comprovação de execução. Laudos dispersos, histórico inexistente por ativo.</p>
+      </div>
+      <div class="cc-after">
+        <span class="cc-tag">Depois</span>
+        <p>Rastreabilidade completa por ativo. Prestador executa no celular, laudo digital com GPS e timestamp gerado automaticamente.</p>
+        <div class="cc-signal">Conformidade comprovável antes da auditoria, não em resposta a ela.</div>
+      </div>
+    </div>
+
+    <div class="client-case">
+      <div class="cc-client">
+        <div class="cc-name">The Coffee</div>
+        <div class="cc-sector">Franquias / Food Service</div>
+      </div>
+      <div class="cc-before">
+        <span class="cc-tag">Antes</span>
+        <p>Padronização de lojas dependia de visitas presenciais pontuais. Gerente de expansão não sabia quais unidades estavam fora do padrão entre visitas.</p>
+      </div>
+      <div class="cc-after">
+        <span class="cc-tag">Depois</span>
+        <p>Checklist de planograma por unidade com evidência fotográfica. Painel consolidado da rede em tempo real. Gestor identifica desvio antes da visita presencial.</p>
+        <div class="cc-signal">Auditoria de rede deixou de ser evento e virou processo contínuo.</div>
+      </div>
+    </div>
+
+    <div class="client-case">
+      <div class="cc-client">
+        <div class="cc-name">Pedra Agroindustrial</div>
+        <div class="cc-sector">Usina / Indústria</div>
+      </div>
+      <div class="cc-before">
+        <span class="cc-tag">Antes</span>
+        <p>Conformidade ambiental e ESG documentada em papel e planilha. Processos de inspeção de NR dependentes de disciplina individual.</p>
+      </div>
+      <div class="cc-after">
+        <span class="cc-tag">Depois</span>
+        <p>Evidência digital de execução por processo. Relatório de conformidade ambiental e NR organizados automaticamente para auditoria.</p>
+        <div class="cc-signal">ESG e conformidade NR viraram ativo de governança, não risco de auditoria.</div>
+      </div>
+    </div>
+
+    <div class="client-case">
+      <div class="cc-client">
+        <div class="cc-name">Rede Boteco São Bento</div>
+        <div class="cc-sector">Alimentício / ANVISA</div>
+      </div>
+      <div class="cc-before">
+        <span class="cc-tag">Antes</span>
+        <p>Processos de higiene e controle de temperatura sem evidência auditável. Controle manual, impossível de provar em caso de fiscalização.</p>
+      </div>
+      <div class="cc-after">
+        <span class="cc-tag">Depois</span>
+        <p>Checklist de abertura e fechamento por unidade com evidência fotográfica. Alerta automático por desvio de temperatura. Histórico disponível para inspeção da ANVISA.</p>
+        <div class="cc-signal">Conformidade sanitária operacional, não só declarativa.</div>
+      </div>
+    </div>
+
+    <div class="client-case">
+      <div class="cc-client">
+        <div class="cc-name">Midea</div>
+        <div class="cc-sector">Bens de Consumo / Pricing</div>
+      </div>
+      <div class="cc-before">
+        <span class="cc-tag">Antes</span>
+        <p>Monitoramento de pricing online feito de forma manual e fragmentada. Sem visibilidade sistêmica de desvios de MAP em canais digitais.</p>
+      </div>
+      <div class="cc-after">
+        <span class="cc-tag">Depois</span>
+        <p>Monitoramento automatizado de pricing com alertas de desvio em tempo real. Inteligência de mercado para decisão de pricing orientada a dados de canal.</p>
+        <div class="cc-signal">Governança de pricing passou de reativa para preventiva.</div>
+      </div>
+    </div>
+
+    <div class="client-case">
+      <div class="cc-client">
+        <div class="cc-name">Samsung</div>
+        <div class="cc-sector">Eletroeletrônicos</div>
+      </div>
+      <div class="cc-before">
+        <span class="cc-tag">Antes</span>
+        <p>Gestão de equipe de campo sem roteirização estruturada. Cobertura de pontos de venda dependente de decisão individual do promotor.</p>
+      </div>
+      <div class="cc-after">
+        <span class="cc-tag">Depois</span>
+        <p>Roteirização da equipe em campo com priorização por potencial de ponto de venda. Registro de visita com evidência. Gestor regional com visibilidade de cobertura em tempo real.</p>
+        <div class="cc-signal">Execução de trade marketing com governança e comprovação de presença.</div>
+      </div>
+    </div>
+
+    <div class="quote-box">
+      <p>Antes, a retenção dependia do esforço do cliente para extrair valor. Depois, passou a ser resultado de um processo estruturado. O cliente deixou de 'usar quando precisa' e passou a operar o produto como parte do fluxo diário de negócio.</p>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- ══ CASE 02 ══ -->
+  <section id="imaxmuve">
+    <div class="case-header">
+      <div class="case-num">Case 02</div>
+      <h2>iMAX Games · MUVE Digital</h2>
+      <div class="case-sub">8 anos construindo produto de ponta a ponta — mobile B2C, licenças enterprise e dois spin-offs</div>
+    </div>
+
+    <p class="body-text">A atuação na iMAX Games (2007-2015) e MUVE Digital (2015-2018) cobriu uma evolução deliberada: de membro de equipe de criação a coordenadora de produto e produção, e depois a Head de Produto na MUVE. Esse percurso atravessou o surgimento do ecossistema mobile brasileiro — os primeiros iPhones e Androids chegando ao mercado.</p>
+
+    <div class="timeline">
+      <div class="tl-card t1">
+        <div class="tl-period">2007 — 2009</div>
+        <h5>Pesquisa e Criação</h5>
+        <ul>
+          <li>Game design e roteiro</li>
+          <li>Primeiros advergames web</li>
+          <li>Projetos MEC (Acessa Física)</li>
+        </ul>
+      </div>
+      <div class="tl-card t2">
+        <div class="tl-period">2009 — 2012</div>
+        <h5>Equipe de Produto</h5>
+        <ul>
+          <li>Design de interface e UX mobile</li>
+          <li>Testes com usuários</li>
+          <li>Games iOS e Android</li>
+        </ul>
+      </div>
+      <div class="tl-card t3">
+        <div class="tl-period">2012 — 2018</div>
+        <h5>Coordenação e Head</h5>
+        <ul>
+          <li>Coordenação de equipes de arte e produção</li>
+          <li>Head de Produto na MUVE Digital</li>
+          <li>Spin-offs e produto adquirido</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="b2c">
+    <div class="section-tag">Bloco A — Produto Mobile B2C</div>
+
+    <div class="project-card">
+      <div class="pc-title">Dragon Raid Village at Wars</div>
+      <div class="pc-type">Game iOS e Android · iMAX Games · 2012</div>
+      <div class="pc-role">Papel: Concepção de mecânica inovadora (acelerômetro + sopro no microfone) e coordenação de produção</div>
+      <div class="pc-note">+1 milhão de downloads · Selecionado entre os 10 melhores apps do FILE Festival 2012 (SESI-SP)</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">Cocoricó: Brincando de Pega-Pega</div>
+      <div class="pc-type">Game iOS e Android · TV Cultura · 2014</div>
+      <div class="pc-role">Papel: Game design completo: mecânicas, balanceamento de fases, mockups, wireframes e coordenação de equipe</div>
+      <div class="pc-note">Produto licenciado para TV Cultura — entrega dentro de restrições de franquia e prazo editorial</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">Cowboy vs Aliens vs Ninjas</div>
+      <div class="pc-type">Game iOS e Android · iMAX Games · 2012-2015</div>
+      <div class="pc-role">Papel: Criação do game design, narrativa, roteiro do trailer e cinematic (prequel dos personagens)</div>
+      <div class="pc-note">Produto B2C com múltiplos updates e ciclo de vida gerenciado</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">Uga Buga Dino Rush</div>
+      <div class="pc-type">Game iOS e Android · iMAX Games · 2013</div>
+      <div class="pc-role">Papel: Criação de conceito, game design 3D e coordenação da equipe de produção</div>
+      <div class="pc-note">Gráficos 3D, sistema de colecionáveis e power-ups — complexidade técnica gerenciada do lado do produto</div>
+    </div>
+  </section>
+
+  <section id="enterprise">
+    <div class="section-tag">Bloco B — Projetos com Stakeholder Licenciado e Enterprise</div>
+
+    <div class="project-card">
+      <div class="pc-title">Cindemônica — Livro Interativo</div>
+      <div class="pc-type">Produto digital · Maurício de Sousa Produções · 2015</div>
+      <div class="pc-role">Papel: Transposição de livro impresso para aplicativo preservando canonicidade. Conceito, layouts, protótipo e aprovação pelo cliente</div>
+      <div class="pc-note">Não era um game — era um novo formato áudio-tátil-visual. Proposta criada do zero e validada com o cliente antes do desenvolvimento</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">Corre, Chico! — Game Turma da Mônica</div>
+      <div class="pc-type">Game iOS e Android · Maurício de Sousa Produções · 2015</div>
+      <div class="pc-role">Papel: Game design completo: power-ups, cenários, regras, obstáculos, in-app purchase e balanceamento. Coordenação com Unity</div>
+      <div class="pc-note">Parceria com franquia de alto valor — entrega com controle de qualidade e aprovação em múltiplos stages</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">BMW Mini Countryman + Audi — Salão do Automóvel</div>
+      <div class="pc-type">Totens interativos touch · 2010-2011</div>
+      <div class="pc-role">Papel: Definição de requisitos de interface e conteúdo multimídia para totens no Salão do Automóvel</div>
+      <div class="pc-note">Ambiente de exposição com público massivo — UX para uso sem instrução e sem suporte presencial</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">Hospital Albert Einstein — Leitor Interativo em Recepção</div>
+      <div class="pc-type">Produto touch · Hospital Albert Einstein</div>
+      <div class="pc-role">Papel: Definição de requisitos e escopo: leitor dinâmico e interativo em plataforma touch para recepção hospitalar</div>
+      <div class="pc-note">Usuário-alvo: pacientes idosos. Produto projetado para uso sem mediação, sem treinamento, com foco em acessibilidade e informação sobre condições de saúde</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">Arteris — Realidade Aumentada em HQ Impressa</div>
+      <div class="pc-type">App iOS e Android · Arteris · 2015</div>
+      <div class="pc-role">Papel: Criação do conceito e documentos de design do app, incluindo minigames, RA e sistema de download de edições anteriores</div>
+      <div class="pc-note">Projeto que uniu mídia física e digital — integração de canais como requisito de produto</div>
+    </div>
+  </section>
+
+  <section id="spinoffs">
+    <div class="section-tag">Bloco C — Spin-offs: produtos que geraram negócios</div>
+
+    <div class="project-card">
+      <div class="pc-title">HouseViewer 360 — Realidade Virtual para Imóveis</div>
+      <div class="pc-type">Spin-off · Setor Imobiliário · MUVE Digital</div>
+      <div class="pc-role">Papel: Produto de visualização imersiva de imóveis com câmeras 360 e realidade virtual. Redução de até 2/3 no tempo de captação de imagens</div>
+      <div class="pc-note">Projeto iniciado como demanda de cliente que gerou produto próprio e empresa independente — HouseViewer 360</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">Unify Studio — Ferramenta de Autoria para Conteúdo Didático Digital</div>
+      <div class="pc-type">Produto SaaS · MUVE Digital</div>
+      <div class="pc-role">Papel: Head de Produto. Plataforma que permitia editoras e professores criarem livros digitais interativos sem programadores</div>
+      <div class="pc-note">Produto adquirido por grande grupo de tecnologia — validação de mercado e valor de produto independente do contexto de origem</div>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- ══ CASE 03 ══ -->
+  <section id="regulados">
+    <div class="case-header">
+      <div class="case-num">Case 03</div>
+      <h2>Projetos em Ambientes Regulados</h2>
+      <div class="case-sub">Saúde, saneamento e governo — onde o erro tem consequência real e a adoção não é opcional</div>
+    </div>
+
+    <p class="body-text">Produtos e projetos em saúde, saneamento e governo operam com restrições que a maioria dos contextos tech não tem: conformidade regulatória, usuários sem alternativa de não-uso, aprovação institucional e consequências diretas para quem usa mal. Entregar nesses contextos exige gestão de escopo, stakeholders e qualidade acima da média — e ensina que adoção precisa ser projetada, não esperada.</p>
+  </section>
+
+  <section id="saude">
+    <div class="section-tag">Saúde</div>
+
+    <div class="project-card">
+      <div class="pc-title">Medicare Gestão em Saúde — Telemedicina</div>
+      <div class="pc-type">Projeto · MUVE Digital</div>
+      <div class="pc-role">Papel: Criação de conteúdo interativo e trilhas de aprendizagem para capacitação de médicos em procedimentos de cirurgia não invasiva via telemedicina</div>
+      <div class="pc-note">Usuário técnico em contexto de alta responsabilidade. Design instrucional com precisão clínica — conteúdo precisava ser correto, claro e auditável</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">Hospital Albert Einstein — Recepção Hospitalar</div>
+      <div class="pc-type">Projeto · MUVE Digital</div>
+      <div class="pc-role">Papel: Produto touch para leitura dinâmica e interativa na recepção, voltado a pacientes idosos. Definição de requisitos, escopo e entrega</div>
+      <div class="pc-note">Contexto hospitalar regulado — conformidade com ambiente, acessibilidade e propósito de informação em saúde para o paciente</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">SESC Multiplataforma — Saúde Bucal em Consultórios Odontológicos</div>
+      <div class="pc-type">Projeto · Múltiplas unidades (Piracicaba, Pinheiros, Belenzinho)</div>
+      <div class="pc-role">Papel: Produto interativo de educação em saúde bucal implantado em consultórios odontológicos</div>
+      <div class="pc-note">Ambiente clínico regulado, público variado, uso sem instrução — produto que precisava funcionar sem mediação em contexto de espera e cuidado</div>
+    </div>
+  </section>
+
+  <section id="saneamento">
+    <div class="section-tag">Saneamento</div>
+
+    <div class="project-card">
+      <div class="pc-title">Aegea / Hydrus — Educação Corporativa em Saneamento</div>
+      <div class="pc-type">Projeto · MUVE Digital · Parceria Hydrus</div>
+      <div class="pc-role">Papel: Criação completa de material de enablement, adoção e treinamento interativo para o setor de saneamento. Trilha de aprendizagem corporativa multiplataforma</div>
+      <div class="pc-note">Setor altamente regulado. Projeto reconhecido publicamente: Maíra foi palestrante no webinar "Tecnologia & Inovação: novidades em capacitação no saneamento" da ABES, ao lado do CEO da Hydrus, moderado pelo diretor nacional da ABES.</div>
+    </div>
+  </section>
+
+  <section id="governo">
+    <div class="section-tag">Governo e Institucional</div>
+
+    <div class="project-card">
+      <div class="pc-title">Acessa Física / MEC — 13 Simuladores para Ensino de Física</div>
+      <div class="pc-type">Projeto · Ministério da Educação · MCT · 2007-2015</div>
+      <div class="pc-role">Papel: Resposta a edital público federal. Definição de requisitos com especialistas em Física, design instrucional, testes com usuários e entrega via Portal do Professor do MEC</div>
+      <div class="pc-note">Escala nacional. Distribuição direta em portal governamental. Processo formal com múltiplas aprovações institucionais</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">Museu a Céu Aberto 'Caminhos do Conhecimento' — UFSCar</div>
+      <div class="pc-type">Projeto · CNPq · UFSCar / LABi · 2015</div>
+      <div class="pc-role">Papel: Escrita do projeto para financiamento CNPq. Após aprovação: definição de requisitos de todas as plataformas (app móvel, totens, QR Code, RA) e coordenação das equipes</div>
+      <div class="pc-note">Produto multiplataforma em ambiente universitário público — entrega com controle de qualidade institucional e prestação de contas ao financiador</div>
+    </div>
+
+    <div class="project-card">
+      <div class="pc-title">SESC — Memórias de um Carbono + Projeto Átomo</div>
+      <div class="pc-type">Projeto · MEC + Labi/UFSCar · 2011-2013</div>
+      <div class="pc-role">Papel: Instalações interativas itinerantes com Kinect e interfaces naturais. Expostas nos SESCs de Campinas e Itaquera e na Mostra de Ciência e Tecnologia em Políticas Públicas</div>
+      <div class="pc-note">160 mil visitantes · Financiamento do Ministério da Educação · Entrega em ambiente de exposição com público massivo e diverso</div>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- ══ PESQUISA ══ -->
+  <section id="pesquisa">
+    <div class="origin-header">
+      <div class="oh-label">A origem do ponto de vista</div>
+      <h2>Pesquisa aplicada em adoção de tecnologia — antes do mercado ter nome para o problema</h2>
+      <div class="oh-meta">Unicamp · UFSCar · MIT · CAPES · CNPq · 2007 — 2018</div>
+    </div>
+
+    <p class="body-text">Antes de fazer produto em contexto de mercado, estudei com método e financiamento competitivo o problema que hoje está no centro da minha carreira: por que as pessoas adotam — ou rejeitam — uma tecnologia quando ela chega ao contexto onde trabalham ou aprendem.</p>
+    <p class="body-text">Esse período não foi paralelo à carreira. Foi a origem do ponto de vista que atravessa todos os projetos deste portfólio. As perguntas eram as mesmas que o mercado levaria anos para formular como produto: o que faz uma tecnologia ser incorporada à rotina? Quando ela falha, a causa é o produto ou o contexto de uso?</p>
+
+    <div class="research-card">
+      <div class="rc-left">
+        <div class="rc-title">One Laptop per Child</div>
+        <div class="rc-period">2007 — 2009</div>
+      </div>
+      <div class="rc-right">
+        <div class="rc-anchor">Lab Prof. Armando Valente · Unicamp / MIT</div>
+        <p>Pesquisa no laboratório de referência nacional em tecnologia educacional, em parceria com programa do MIT. Estudo de como crianças adotam tecnologia no momento em que a internet banda larga chegava ao Brasil — comportamento de usuário real em contexto real, antes de qualquer empresa ter esse problema como produto.</p>
+      </div>
+    </div>
+
+    <div class="research-card">
+      <div class="rc-left">
+        <div class="rc-title">Cooperação Brasil-Espanha</div>
+        <div class="rc-period">2009 — 2011</div>
+      </div>
+      <div class="rc-right">
+        <div class="rc-anchor">CAPES · Unicamp / Universidad de Vic</div>
+        <p>Projeto internacional financiado pela CAPES sobre uso de dispositivos móveis quando o smartphone ainda engatinhava no Brasil. Dados de comportamento de usuário mobile em dois países — observados antes de qualquer empresa de tech ter escala para medir isso sistematicamente.</p>
+      </div>
+    </div>
+
+    <div class="research-card">
+      <div class="rc-left">
+        <div class="rc-title">Post-doc UFSCar</div>
+        <div class="rc-period">2013 — 2014</div>
+      </div>
+      <div class="rc-right">
+        <div class="rc-anchor">CNPq · Programa de Ensino de Ciências</div>
+        <p>Pesquisa aplicada sobre o que faz uma tecnologia ser adotada ou rejeitada em contexto real de sala de aula. Em linguagem de produto: estudo de ativação, churn e retenção com método científico, antes dos termos existirem. Resultados publicados em periódicos revisados e apresentados em eventos científicos e corporativos no Brasil e exterior.</p>
+      </div>
+    </div>
+
+    <div class="quote-box dark">
+      <p>Apresentei os mesmos resultados de pesquisa sobre adoção, mudança de comportamento e uso de tecnologia em ambientes científicos e em salas de diretoria, para educadores e para executivos. Transitar entre esses mundos não é uma habilidade secundária — é o que permite entender tanto o processo do cliente quanto o comportamento do usuário final, ao mesmo tempo.</p>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <div class="closing">
+    <h3>O que atravessa todos esses projetos</h3>
+    <p>Não é o setor, o tipo de produto ou o tamanho do cliente. É a mesma pergunta que aparece em todos: o processo de negócio do cliente realmente mudou? E se não mudou, o que precisa ser ajustado — no produto, no projeto, na jornada ou no contexto de uso — para que a mudança aconteça de verdade.</p>
+  </div>
+
+</main>
+
+<script>
+// Scroll spy
+const sections = document.querySelectorAll('section[id], div[id="cover"]');
+const navLinks = document.querySelectorAll('nav a');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + entry.target.id) {
+          link.classList.add('active');
+        }
+      });
+    }
+  });
+}, { rootMargin: '-20% 0px -70% 0px' });
+
+sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
